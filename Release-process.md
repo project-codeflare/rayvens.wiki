@@ -32,7 +32,7 @@ RUN pip install rayvens==${rayvens_version} --extra-index http://192.168.50.222/
 # upload to pipy
 twine upload dist/*
 
-# build docker image
+# restore Dockerfile.release and build docker image
 docker build . -f  Dockerfile.release --build-arg rayvens_version=0.4.0 -t quay.io/ibm/rayvens:0.4.0
 
 # push docker image
