@@ -1,5 +1,3 @@
-Release process:
-
 ```
 pip install ray[default,serve,k8s]==1.4.1 wheel twine pypiserver
 
