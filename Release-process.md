@@ -29,7 +29,7 @@ pip install --extra-index http://localhost/simple rayvens==0.4.0
 RUN pip install rayvens==${rayvens_version} --extra-index http://192.168.50.222/simple --trusted-host 192.168.50.222
 
 
-# upload to pipy
+# upload to pypi
 twine upload dist/*
 
 # restore Dockerfile.release and build docker image
