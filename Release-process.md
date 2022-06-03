@@ -23,9 +23,9 @@ pypi-server -p 80 packages
 pip uninstall rayvens
 pip install --extra-index http://localhost/simple rayvens==0.4.0
 
-# test…
+# test
 
-# test dockerbuild with Dockerfile.release edited to be
+# test docker build with Dockerfile.release edited to be
 RUN pip install rayvens==${rayvens_version} --extra-index http://192.168.50.222/simple --trusted-host 192.168.50.222
 
 
