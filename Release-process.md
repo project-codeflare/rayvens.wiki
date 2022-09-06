@@ -21,7 +21,7 @@ pypi-server -p 80 packages
 
 # install the package
 pip uninstall rayvens
-pip install --extra-index http://localhost/simple rayvens==0.4.0
+pip install --extra-index http://localhost/simple rayvens==0.6.0
 
 # test
 
@@ -33,11 +33,11 @@ RUN pip install rayvens==${rayvens_version} --extra-index http://192.168.50.222/
 twine upload dist/*
 
 # restore Dockerfile.release and build docker image
-docker build . -f  Dockerfile.release --build-arg rayvens_version=0.4.0 -t quay.io/ibm/rayvens:0.4.0
+docker build . -f  Dockerfile.release --build-arg rayvens_version=0.6.0 -t quay.io/ibm/rayvens:0.6.0
 
 # push docker image
 docker login quay.io
-docker push quay.io/ibm/rayvens:0.4.0
-docker tag quay.io/ibm/rayvens:0.4.0 quay.io/ibm/rayvens:latest
+docker push quay.io/ibm/rayvens:0.6.0
+docker tag quay.io/ibm/rayvens:0.6.0 quay.io/ibm/rayvens:latest
 docker push quay.io/ibm/rayvens:latest
 ```
